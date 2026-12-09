@@ -1,0 +1,497 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<package xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="en">
+  <metadata>
+    <dc:rights>Public domain in the USA.</dc:rights>
+    <dc:identifier id="id">http://www.gutenberg.org/74</dc:identifier>
+    <dc:creator id="author_0">Mark Twain</dc:creator>
+    <meta property="file-as" refines="#author_0">Twain, Mark</meta>
+    <meta property="role" refines="#author_0" scheme="marc:relators">aut</meta>
+    <dc:title>The Adventures of Tom Sawyer, Complete</dc:title>
+    <dc:language>en</dc:language>
+    <dc:subject>Humorous stories</dc:subject>
+    <dc:subject>Bildungsromans</dc:subject>
+    <dc:subject>Boys -- Fiction</dc:subject>
+    <dc:subject>Male friendship -- Fiction</dc:subject>
+    <dc:subject>Adventure stories</dc:subject>
+    <dc:subject>Missouri -- Fiction</dc:subject>
+    <dc:subject>Sawyer, Tom (Fictitious character) -- Fiction</dc:subject>
+    <dc:subject>Child witnesses -- Fiction</dc:subject>
+    <dc:subject>Runaway children -- Fiction</dc:subject>
+    <dc:subject>Mississippi River Valley -- Fiction</dc:subject>
+    <dc:date>2004-07-01</dc:date>
+    <meta property="dcterms:modified">2026-10-01T07:48:32Z</meta>
+    <dc:source>https://www.gutenberg.org/files/74/74-h/74-h.htm</dc:source>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessibilityFeature">readingOrder</meta>
+    <meta property="schema:accessibilityHazard">none</meta>
+    <meta property="schema:accessModeSufficient">textual,visual</meta>
+    <meta property="schema:accessibilitySummary">This publication may not have complete alternative text descriptions.</meta>
+    <meta name="cover" content="id-9072520030350783319"/>
+  </metadata>
+  <manifest>
+    <!--Image: 784 x 1000 size=218572 q=90-->
+    <item href="6582568855533892421_cover.jpg" id="id-9072520030350783319" media-type="image/jpeg" properties="cover-image"/>
+    <!--Image: 764 x 974 size=239068 q=90-->
+    <item href="6582568855533892421_bookcover.jpg" id="img_images_bookcover.jpg" media-type="image/jpeg"/>
+    <!--Image: 204 x 1028 size=34966 -->
+    <item href="6582568855533892421_spine.jpg" id="img_images_spine.jpg" media-type="image/jpeg"/>
+    <!--Image: 750 x 1027 size=240089 q=70-->
+    <item href="6582568855533892421_frontispiece.jpg" id="img_images_frontispiece.jpg" media-type="image/jpeg"/>
+    <!--Image: 843 x 1030 size=82712 -->
+    <item href="6582568855533892421_titlepage.jpg" id="img_images_titlepage.jpg" media-type="image/jpeg"/>
+    <!--Image: 473 x 245 size=12541 -->
+    <item href="6582568855533892421_dedication.jpg" id="img_images_dedication.jpg" media-type="image/jpeg"/>
+    <!--Image: 791 x 959 size=188782 -->
+    <item href="6582568855533892421_01-017.jpg" id="img_images_01-017.jpg" media-type="image/jpeg"/>
+    <!--Image: 293 x 627 size=56127 -->
+    <item href="6582568855533892421_01-018.jpg" id="img_images_01-018.jpg" media-type="image/jpeg"/>
+    <!--Image: 430 x 309 size=50195 -->
+    <item href="6582568855533892421_01-019.jpg" id="img_images_01-019.jpg" media-type="image/jpeg"/>
+    <!--Image: 358 x 537 size=57529 -->
+    <item href="6582568855533892421_01-023.jpg" id="img_images_01-023.jpg" media-type="image/jpeg"/>
+    <!--Image: 394 x 521 size=57871 -->
+    <item href="6582568855533892421_01-025.jpg" id="img_images_01-025.jpg" media-type="image/jpeg"/>
+    <!--Image: 790 x 971 size=208971 -->
+    <item href="6582568855533892421_02-026.jpg" id="img_images_02-026.jpg" media-type="image/jpeg"/>
+    <!--Image: 692 x 515 size=105866 -->
+    <item href="6582568855533892421_02-028.jpg" id="img_images_02-028.jpg" media-type="image/jpeg"/>
+    <!--Image: 787 x 1024 size=177687 -->
+    <item href="6582568855533892421_02-030.jpg" id="img_images_02-030.jpg" media-type="image/jpeg"/>
+    <!--Image: 510 x 176 size=25764 -->
+    <item href="6582568855533892421_02-031.jpg" id="img_images_02-031.jpg" media-type="image/jpeg"/>
+    <!--Image: 332 x 501 size=50569 -->
+    <item href="6582568855533892421_02-032.jpg" id="img_images_02-032.jpg" media-type="image/jpeg"/>
+    <!--Image: 783 x 941 size=204802 -->
+    <item href="6582568855533892421_03-033.jpg" id="img_images_03-033.jpg" media-type="image/jpeg"/>
+    <!--Image: 420 x 404 size=43387 -->
+    <item href="6582568855533892421_03-034.jpg" id="img_images_03-034.jpg" media-type="image/jpeg"/>
+    <!--Image: 669 x 505 size=110055 -->
+    <item href="6582568855533892421_03-035.jpg" id="img_images_03-035.jpg" media-type="image/jpeg"/>
+    <!--Image: 325 x 485 size=44857 -->
+    <item href="6582568855533892421_03-036.jpg" id="img_images_03-036.jpg" media-type="image/jpeg"/>
+    <!--Image: 413 x 419 size=62580 -->
+    <item href="6582568855533892421_03-038.jpg" id="img_images_03-038.jpg" media-type="image/jpeg"/>
+    <!--Image: 368 x 473 size=59632 -->
+    <item href="6582568855533892421_03-039a.jpg" id="img_images_03-039a.jpg" media-type="image/jpeg"/>
+    <!--Image: 327 x 448 size=39310 -->
+    <item href="6582568855533892421_03-039b.jpg" id="img_images_03-039b.jpg" media-type="image/jpeg"/>
+    <!--Image: 335 x 905 size=93509 -->
+    <item href="6582568855533892421_03-040.jpg" id="img_images_03-040.jpg" media-type="image/jpeg"/>
+    <!--Image: 774 x 257 size=36400 -->
+    <item href="6582568855533892421_03-041.jpg" id="img_images_03-041.jpg" media-type="image/jpeg"/>
+    <!--Image: 829 x 963 size=226140 -->
+    <item href="6582568855533892421_04-042.jpg" id="img_images_04-042.jpg" media-type="image/jpeg"/>
+    <!--Image: 323 x 463 size=48305 -->
+    <item href="6582568855533892421_04-044.jpg" id="img_images_04-044.jpg" media-type="image/jpeg"/>
+    <!--Image: 384 x 576 size=65899 -->
+    <item href="6582568855533892421_04-045.jpg" id="img_images_04-045.jpg" media-type="image/jpeg"/>
+    <!--Image: 647 x 505 size=98195 -->
+    <item href="6582568855533892421_04-047.jpg" id="img_images_04-047.jpg" media-type="image/jpeg"/>
+    <!--Image: 370 x 522 size=65582 -->
+    <item href="6582568855533892421_04-051.jpg" id="img_images_04-051.jpg" media-type="image/jpeg"/>
+    <!--Image: 774 x 300 size=45722 -->
+    <item href="6582568855533892421_04-052.jpg" id="img_images_04-052.jpg" media-type="image/jpeg"/>
+    <!--Image: 768 x 931 size=212612 -->
+    <item href="6582568855533892421_05-053.jpg" id="img_images_05-053.jpg" media-type="image/jpeg"/>
+    <!--Image: 345 x 492 size=46857 -->
+    <item href="6582568855533892421_05-054.jpg" id="img_images_05-054.jpg" media-type="image/jpeg"/>
+    <!--Image: 794 x 558 size=98896 -->
+    <item href="6582568855533892421_05-055.jpg" id="img_images_05-055.jpg" media-type="image/jpeg"/>
+    <!--Image: 359 x 544 size=51805 -->
+    <item href="6582568855533892421_05-057.jpg" id="img_images_05-057.jpg" media-type="image/jpeg"/>
+    <!--Image: 492 x 373 size=52286 -->
+    <item href="6582568855533892421_05-058.jpg" id="img_images_05-058.jpg" media-type="image/jpeg"/>
+    <!--Image: 614 x 389 size=35784 -->
+    <item href="6582568855533892421_05-059.jpg" id="img_images_05-059.jpg" media-type="image/jpeg"/>
+    <!--Image: 808 x 1011 size=209124 -->
+    <item href="6582568855533892421_06-060.jpg" id="img_images_06-060.jpg" media-type="image/jpeg"/>
+    <!--Image: 367 x 516 size=56953 -->
+    <item href="6582568855533892421_06-063.jpg" id="img_images_06-063.jpg" media-type="image/jpeg"/>
+    <!--Image: 341 x 488 size=44603 -->
+    <item href="6582568855533892421_06-064.jpg" id="img_images_06-064.jpg" media-type="image/jpeg"/>
+    <!--Image: 322 x 580 size=50020 -->
+    <item href="6582568855533892421_06-067.jpg" id="img_images_06-067.jpg" media-type="image/jpeg"/>
+    <!--Image: 346 x 518 size=50214 -->
+    <item href="6582568855533892421_06-069.jpg" id="img_images_06-069.jpg" media-type="image/jpeg"/>
+    <!--Image: 454 x 348 size=28286 -->
+    <item href="6582568855533892421_06-070.jpg" id="img_images_06-070.jpg" media-type="image/jpeg"/>
+    <!--Image: 373 x 459 size=47768 -->
+    <item href="6582568855533892421_06-071.jpg" id="img_images_06-071.jpg" media-type="image/jpeg"/>
+    <!--Image: 777 x 912 size=182055 -->
+    <item href="6582568855533892421_07-072.jpg" id="img_images_07-072.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 516 size=54583 -->
+    <item href="6582568855533892421_07-077.jpg" id="img_images_07-077.jpg" media-type="image/jpeg"/>
+    <!--Image: 765 x 336 size=55892 -->
+    <item href="6582568855533892421_07-078.jpg" id="img_images_07-078.jpg" media-type="image/jpeg"/>
+    <!--Image: 810 x 924 size=202319 -->
+    <item href="6582568855533892421_08-079.jpg" id="img_images_08-079.jpg" media-type="image/jpeg"/>
+    <!--Image: 337 x 941 size=103035 -->
+    <item href="6582568855533892421_08-081.jpg" id="img_images_08-081.jpg" media-type="image/jpeg"/>
+    <!--Image: 345 x 545 size=60267 -->
+    <item href="6582568855533892421_08-083.jpg" id="img_images_08-083.jpg" media-type="image/jpeg"/>
+    <!--Image: 359 x 510 size=51754 -->
+    <item href="6582568855533892421_08-084.jpg" id="img_images_08-084.jpg" media-type="image/jpeg"/>
+    <!--Image: 814 x 920 size=180084 -->
+    <item href="6582568855533892421_09-085.jpg" id="img_images_09-085.jpg" media-type="image/jpeg"/>
+    <!--Image: 362 x 548 size=55401 -->
+    <item href="6582568855533892421_09-086.jpg" id="img_images_09-086.jpg" media-type="image/jpeg"/>
+    <!--Image: 332 x 494 size=50883 -->
+    <item href="6582568855533892421_09-088.jpg" id="img_images_09-088.jpg" media-type="image/jpeg"/>
+    <!--Image: 646 x 519 size=105366 -->
+    <item href="6582568855533892421_09-091.jpg" id="img_images_09-091.jpg" media-type="image/jpeg"/>
+    <!--Image: 706 x 303 size=47795 -->
+    <item href="6582568855533892421_09-092.jpg" id="img_images_09-092.jpg" media-type="image/jpeg"/>
+    <!--Image: 788 x 919 size=177562 -->
+    <item href="6582568855533892421_10-093.jpg" id="img_images_10-093.jpg" media-type="image/jpeg"/>
+    <!--Image: 795 x 1030 size=157291 -->
+    <item href="6582568855533892421_10-095.jpg" id="img_images_10-095.jpg" media-type="image/jpeg"/>
+    <!--Image: 654 x 533 size=93789 -->
+    <item href="6582568855533892421_10-098.jpg" id="img_images_10-098.jpg" media-type="image/jpeg"/>
+    <!--Image: 417 x 545 size=66390 -->
+    <item href="6582568855533892421_10-100.jpg" id="img_images_10-100.jpg" media-type="image/jpeg"/>
+    <!--Image: 774 x 931 size=185920 -->
+    <item href="6582568855533892421_11-101.jpg" id="img_images_11-101.jpg" media-type="image/jpeg"/>
+    <!--Image: 356 x 495 size=51924 -->
+    <item href="6582568855533892421_11-102.jpg" id="img_images_11-102.jpg" media-type="image/jpeg"/>
+    <!--Image: 674 x 512 size=116814 -->
+    <item href="6582568855533892421_11-103.jpg" id="img_images_11-103.jpg" media-type="image/jpeg"/>
+    <!--Image: 447 x 271 size=18362 -->
+    <item href="6582568855533892421_11-106.jpg" id="img_images_11-106.jpg" media-type="image/jpeg"/>
+    <!--Image: 826 x 874 size=185369 -->
+    <item href="6582568855533892421_12-107.jpg" id="img_images_12-107.jpg" media-type="image/jpeg"/>
+    <!--Image: 351 x 484 size=53586 -->
+    <item href="6582568855533892421_12-108.jpg" id="img_images_12-108.jpg" media-type="image/jpeg"/>
+    <!--Image: 680 x 501 size=110723 -->
+    <item href="6582568855533892421_12-110.jpg" id="img_images_12-110.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 248 size=18666 -->
+    <item href="6582568855533892421_12-112.jpg" id="img_images_12-112.jpg" media-type="image/jpeg"/>
+    <!--Image: 780 x 919 size=179828 -->
+    <item href="6582568855533892421_13-113.jpg" id="img_images_13-113.jpg" media-type="image/jpeg"/>
+    <!--Image: 682 x 527 size=89687 -->
+    <item href="6582568855533892421_13-117.jpg" id="img_images_13-117.jpg" media-type="image/jpeg"/>
+    <!--Image: 368 x 492 size=51671 -->
+    <item href="6582568855533892421_13-118.jpg" id="img_images_13-118.jpg" media-type="image/jpeg"/>
+    <!--Image: 775 x 950 size=214161 -->
+    <item href="6582568855533892421_14-121.jpg" id="img_images_14-121.jpg" media-type="image/jpeg"/>
+    <!--Image: 346 x 495 size=56798 -->
+    <item href="6582568855533892421_14-123.jpg" id="img_images_14-123.jpg" media-type="image/jpeg"/>
+    <!--Image: 383 x 495 size=58589 -->
+    <item href="6582568855533892421_14-124.jpg" id="img_images_14-124.jpg" media-type="image/jpeg"/>
+    <!--Image: 713 x 512 size=100510 -->
+    <item href="6582568855533892421_14-125.jpg" id="img_images_14-125.jpg" media-type="image/jpeg"/>
+    <!--Image: 354 x 486 size=51669 -->
+    <item href="6582568855533892421_14-127.jpg" id="img_images_14-127.jpg" media-type="image/jpeg"/>
+    <!--Image: 815 x 904 size=178274 -->
+    <item href="6582568855533892421_15-128.jpg" id="img_images_15-128.jpg" media-type="image/jpeg"/>
+    <!--Image: 708 x 529 size=110496 -->
+    <item href="6582568855533892421_15-130.jpg" id="img_images_15-130.jpg" media-type="image/jpeg"/>
+    <!--Image: 730 x 379 size=52953 -->
+    <item href="6582568855533892421_15-133.jpg" id="img_images_15-133.jpg" media-type="image/jpeg"/>
+    <!--Image: 798 x 1013 size=220610 -->
+    <item href="6582568855533892421_16-134.jpg" id="img_images_16-134.jpg" media-type="image/jpeg"/>
+    <!--Image: 357 x 523 size=50217 -->
+    <item href="6582568855533892421_16-135.jpg" id="img_images_16-135.jpg" media-type="image/jpeg"/>
+    <!--Image: 351 x 517 size=55631 -->
+    <item href="6582568855533892421_16-139.jpg" id="img_images_16-139.jpg" media-type="image/jpeg"/>
+    <!--Image: 366 x 953 size=115577 -->
+    <item href="6582568855533892421_16-141.jpg" id="img_images_16-141.jpg" media-type="image/jpeg"/>
+    <!--Image: 361 x 524 size=52917 -->
+    <item href="6582568855533892421_16-143.jpg" id="img_images_16-143.jpg" media-type="image/jpeg"/>
+    <!--Image: 831 x 925 size=187706 -->
+    <item href="6582568855533892421_17-144.jpg" id="img_images_17-144.jpg" media-type="image/jpeg"/>
+    <!--Image: 715 x 504 size=119465 -->
+    <item href="6582568855533892421_17-147.jpg" id="img_images_17-147.jpg" media-type="image/jpeg"/>
+    <!--Image: 803 x 880 size=186235 -->
+    <item href="6582568855533892421_18-148.jpg" id="img_images_18-148.jpg" media-type="image/jpeg"/>
+    <!--Image: 489 x 383 size=62838 -->
+    <item href="6582568855533892421_18-150.jpg" id="img_images_18-150.jpg" media-type="image/jpeg"/>
+    <!--Image: 359 x 495 size=62141 -->
+    <item href="6582568855533892421_18-152.jpg" id="img_images_18-152.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 490 size=56766 -->
+    <item href="6582568855533892421_18-154.jpg" id="img_images_18-154.jpg" media-type="image/jpeg"/>
+    <!--Image: 369 x 523 size=59675 -->
+    <item href="6582568855533892421_18-155.jpg" id="img_images_18-155.jpg" media-type="image/jpeg"/>
+    <!--Image: 373 x 510 size=49353 -->
+    <item href="6582568855533892421_18-156.jpg" id="img_images_18-156.jpg" media-type="image/jpeg"/>
+    <!--Image: 353 x 496 size=56756 -->
+    <item href="6582568855533892421_18-157.jpg" id="img_images_18-157.jpg" media-type="image/jpeg"/>
+    <!--Image: 800 x 877 size=174547 -->
+    <item href="6582568855533892421_19-158.jpg" id="img_images_19-158.jpg" media-type="image/jpeg"/>
+    <!--Image: 363 x 519 size=65634 -->
+    <item href="6582568855533892421_19-160.jpg" id="img_images_19-160.jpg" media-type="image/jpeg"/>
+    <!--Image: 797 x 942 size=184743 -->
+    <item href="6582568855533892421_20-161.jpg" id="img_images_20-161.jpg" media-type="image/jpeg"/>
+    <!--Image: 361 x 490 size=56968 -->
+    <item href="6582568855533892421_20-163.jpg" id="img_images_20-163.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 490 size=56761 -->
+    <item href="6582568855533892421_20-165.jpg" id="img_images_20-165.jpg" media-type="image/jpeg"/>
+    <!--Image: 569 x 275 size=30108 -->
+    <item href="6582568855533892421_20-166.jpg" id="img_images_20-166.jpg" media-type="image/jpeg"/>
+    <!--Image: 792 x 905 size=184878 -->
+    <item href="6582568855533892421_21-167.jpg" id="img_images_21-167.jpg" media-type="image/jpeg"/>
+    <!--Image: 712 x 516 size=106739 -->
+    <item href="6582568855533892421_21-168.jpg" id="img_images_21-168.jpg" media-type="image/jpeg"/>
+    <!--Image: 677 x 496 size=91256 -->
+    <item href="6582568855533892421_21-170.jpg" id="img_images_21-170.jpg" media-type="image/jpeg"/>
+    <!--Image: 683 x 505 size=90606 -->
+    <item href="6582568855533892421_21-173.jpg" id="img_images_21-173.jpg" media-type="image/jpeg"/>
+    <!--Image: 356 x 945 size=114210 -->
+    <item href="6582568855533892421_21-174.jpg" id="img_images_21-174.jpg" media-type="image/jpeg"/>
+    <!--Image: 778 x 376 size=54906 -->
+    <item href="6582568855533892421_21-175.jpg" id="img_images_21-175.jpg" media-type="image/jpeg"/>
+    <!--Image: 778 x 926 size=184804 -->
+    <item href="6582568855533892421_22-176.jpg" id="img_images_22-176.jpg" media-type="image/jpeg"/>
+    <!--Image: 690 x 525 size=115002 -->
+    <item href="6582568855533892421_22-177.jpg" id="img_images_22-177.jpg" media-type="image/jpeg"/>
+    <!--Image: 363 x 482 size=53389 -->
+    <item href="6582568855533892421_22-178.jpg" id="img_images_22-178.jpg" media-type="image/jpeg"/>
+    <!--Image: 415 x 508 size=58728 -->
+    <item href="6582568855533892421_22-180.jpg" id="img_images_22-180.jpg" media-type="image/jpeg"/>
+    <!--Image: 791 x 928 size=199511 -->
+    <item href="6582568855533892421_23-181.jpg" id="img_images_23-181.jpg" media-type="image/jpeg"/>
+    <!--Image: 377 x 944 size=112741 -->
+    <item href="6582568855533892421_23-184.jpg" id="img_images_23-184.jpg" media-type="image/jpeg"/>
+    <!--Image: 348 x 483 size=56011 -->
+    <item href="6582568855533892421_23-186.jpg" id="img_images_23-186.jpg" media-type="image/jpeg"/>
+    <!--Image: 672 x 489 size=116825 -->
+    <item href="6582568855533892421_23-188.jpg" id="img_images_23-188.jpg" media-type="image/jpeg"/>
+    <!--Image: 788 x 890 size=170565 -->
+    <item href="6582568855533892421_24-189.jpg" id="img_images_24-189.jpg" media-type="image/jpeg"/>
+    <!--Image: 347 x 493 size=60017 -->
+    <item href="6582568855533892421_24-190.jpg" id="img_images_24-190.jpg" media-type="image/jpeg"/>
+    <!--Image: 764 x 943 size=200138 -->
+    <item href="6582568855533892421_25-191.jpg" id="img_images_25-191.jpg" media-type="image/jpeg"/>
+    <!--Image: 371 x 514 size=61121 -->
+    <item href="6582568855533892421_25-192.jpg" id="img_images_25-192.jpg" media-type="image/jpeg"/>
+    <!--Image: 355 x 484 size=58856 -->
+    <item href="6582568855533892421_25-194.jpg" id="img_images_25-194.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 514 size=54216 -->
+    <item href="6582568855533892421_25-195.jpg" id="img_images_25-195.jpg" media-type="image/jpeg"/>
+    <!--Image: 684 x 518 size=101357 -->
+    <item href="6582568855533892421_25-198.jpg" id="img_images_25-198.jpg" media-type="image/jpeg"/>
+    <!--Image: 801 x 938 size=202081 -->
+    <item href="6582568855533892421_26-199.jpg" id="img_images_26-199.jpg" media-type="image/jpeg"/>
+    <!--Image: 338 x 462 size=44353 -->
+    <item href="6582568855533892421_26-200.jpg" id="img_images_26-200.jpg" media-type="image/jpeg"/>
+    <!--Image: 690 x 516 size=111385 -->
+    <item href="6582568855533892421_26-205.jpg" id="img_images_26-205.jpg" media-type="image/jpeg"/>
+    <!--Image: 365 x 492 size=59199 -->
+    <item href="6582568855533892421_26-207.jpg" id="img_images_26-207.jpg" media-type="image/jpeg"/>
+    <!--Image: 798 x 892 size=174310 -->
+    <item href="6582568855533892421_27-208.jpg" id="img_images_27-208.jpg" media-type="image/jpeg"/>
+    <!--Image: 365 x 489 size=52321 -->
+    <item href="6582568855533892421_27-209.jpg" id="img_images_27-209.jpg" media-type="image/jpeg"/>
+    <!--Image: 755 x 301 size=48548 -->
+    <item href="6582568855533892421_27-211.jpg" id="img_images_27-211.jpg" media-type="image/jpeg"/>
+    <!--Image: 804 x 925 size=195539 -->
+    <item href="6582568855533892421_28-212.jpg" id="img_images_28-212.jpg" media-type="image/jpeg"/>
+    <!--Image: 372 x 516 size=53081 -->
+    <item href="6582568855533892421_28-213.jpg" id="img_images_28-213.jpg" media-type="image/jpeg"/>
+    <!--Image: 676 x 520 size=99466 -->
+    <item href="6582568855533892421_28-214.jpg" id="img_images_28-214.jpg" media-type="image/jpeg"/>
+    <!--Image: 759 x 317 size=52204 -->
+    <item href="6582568855533892421_28-216.jpg" id="img_images_28-216.jpg" media-type="image/jpeg"/>
+    <!--Image: 809 x 919 size=204983 -->
+    <item href="6582568855533892421_29-217.jpg" id="img_images_29-217.jpg" media-type="image/jpeg"/>
+    <!--Image: 361 x 948 size=105427 -->
+    <item href="6582568855533892421_29-220.jpg" id="img_images_29-220.jpg" media-type="image/jpeg"/>
+    <!--Image: 352 x 497 size=55122 -->
+    <item href="6582568855533892421_29-221.jpg" id="img_images_29-221.jpg" media-type="image/jpeg"/>
+    <!--Image: 698 x 520 size=108296 -->
+    <item href="6582568855533892421_29-224.jpg" id="img_images_29-224.jpg" media-type="image/jpeg"/>
+    <!--Image: 512 x 368 size=25342 -->
+    <item href="6582568855533892421_29-225.jpg" id="img_images_29-225.jpg" media-type="image/jpeg"/>
+    <!--Image: 794 x 917 size=189615 -->
+    <item href="6582568855533892421_30-226.jpg" id="img_images_30-226.jpg" media-type="image/jpeg"/>
+    <!--Image: 356 x 488 size=50509 -->
+    <item href="6582568855533892421_30-227.jpg" id="img_images_30-227.jpg" media-type="image/jpeg"/>
+    <!--Image: 344 x 508 size=57354 -->
+    <item href="6582568855533892421_30-229.jpg" id="img_images_30-229.jpg" media-type="image/jpeg"/>
+    <!--Image: 362 x 512 size=61554 -->
+    <item href="6582568855533892421_30-232.jpg" id="img_images_30-232.jpg" media-type="image/jpeg"/>
+    <!--Image: 679 x 514 size=96807 -->
+    <item href="6582568855533892421_30-233.jpg" id="img_images_30-233.jpg" media-type="image/jpeg"/>
+    <!--Image: 371 x 492 size=56193 -->
+    <item href="6582568855533892421_30-234.jpg" id="img_images_30-234.jpg" media-type="image/jpeg"/>
+    <!--Image: 349 x 513 size=60606 -->
+    <item href="6582568855533892421_30-235.jpg" id="img_images_30-235.jpg" media-type="image/jpeg"/>
+    <!--Image: 791 x 909 size=207787 -->
+    <item href="6582568855533892421_31-236.jpg" id="img_images_31-236.jpg" media-type="image/jpeg"/>
+    <!--Image: 361 x 658 size=69805 -->
+    <item href="6582568855533892421_31-237.jpg" id="img_images_31-237.jpg" media-type="image/jpeg"/>
+    <!--Image: 636 x 649 size=110936 -->
+    <item href="6582568855533892421_31-238.jpg" id="img_images_31-238.jpg" media-type="image/jpeg"/>
+    <!--Image: 363 x 495 size=52830 -->
+    <item href="6582568855533892421_31-240.jpg" id="img_images_31-240.jpg" media-type="image/jpeg"/>
+    <!--Image: 354 x 496 size=60175 -->
+    <item href="6582568855533892421_31-242.jpg" id="img_images_31-242.jpg" media-type="image/jpeg"/>
+    <!--Image: 681 x 594 size=110734 -->
+    <item href="6582568855533892421_31-245.jpg" id="img_images_31-245.jpg" media-type="image/jpeg"/>
+    <!--Image: 813 x 926 size=199966 -->
+    <item href="6582568855533892421_32-247.jpg" id="img_images_32-247.jpg" media-type="image/jpeg"/>
+    <!--Image: 683 x 534 size=100119 -->
+    <item href="6582568855533892421_32-248.jpg" id="img_images_32-248.jpg" media-type="image/jpeg"/>
+    <!--Image: 705 x 520 size=101312 -->
+    <item href="6582568855533892421_32-249.jpg" id="img_images_32-249.jpg" media-type="image/jpeg"/>
+    <!--Image: 676 x 286 size=50255 -->
+    <item href="6582568855533892421_32-251.jpg" id="img_images_32-251.jpg" media-type="image/jpeg"/>
+    <!--Image: 803 x 918 size=190253 -->
+    <item href="6582568855533892421_33-252.jpg" id="img_images_33-252.jpg" media-type="image/jpeg"/>
+    <!--Image: 671 x 511 size=95055 -->
+    <item href="6582568855533892421_33-253.jpg" id="img_images_33-253.jpg" media-type="image/jpeg"/>
+    <!--Image: 219 x 728 size=48900 -->
+    <item href="6582568855533892421_33-254.jpg" id="img_images_33-254.jpg" media-type="image/jpeg"/>
+    <!--Image: 675 x 321 size=73531 -->
+    <item href="6582568855533892421_33-255.jpg" id="img_images_33-255.jpg" media-type="image/jpeg"/>
+    <!--Image: 338 x 926 size=98741 -->
+    <item href="6582568855533892421_33-257.jpg" id="img_images_33-257.jpg" media-type="image/jpeg"/>
+    <!--Image: 664 x 515 size=101632 -->
+    <item href="6582568855533892421_33-261.jpg" id="img_images_33-261.jpg" media-type="image/jpeg"/>
+    <!--Image: 311 x 410 size=24643 -->
+    <item href="6582568855533892421_33-263.jpg" id="img_images_33-263.jpg" media-type="image/jpeg"/>
+    <!--Image: 764 x 888 size=160567 -->
+    <item href="6582568855533892421_34-264.jpg" id="img_images_34-264.jpg" media-type="image/jpeg"/>
+    <!--Image: 682 x 528 size=111151 -->
+    <item href="6582568855533892421_34-266.jpg" id="img_images_34-266.jpg" media-type="image/jpeg"/>
+    <!--Image: 356 x 346 size=22015 -->
+    <item href="6582568855533892421_34-267.jpg" id="img_images_34-267.jpg" media-type="image/jpeg"/>
+    <!--Image: 796 x 951 size=196027 -->
+    <item href="6582568855533892421_35-268.jpg" id="img_images_35-268.jpg" media-type="image/jpeg"/>
+    <!--Image: 601 x 562 size=116474 -->
+    <item href="6582568855533892421_35-271.jpg" id="img_images_35-271.jpg" media-type="image/jpeg"/>
+    <!--Image: 641 x 574 size=113702 -->
+    <item href="6582568855533892421_35-273.jpg" id="img_images_35-273.jpg" media-type="image/jpeg"/>
+    <!--Image: 564 x 728 size=113863 -->
+    <item href="6582568855533892421_35-274.jpg" id="img_images_35-274.jpg" media-type="image/jpeg"/>
+    <item href="pgepub.css" id="item1" media-type="text/css"/>
+    <item href="0.css" id="item2" media-type="text/css"/>
+    <item href="1.css" id="item3" media-type="text/css"/>
+    <!--Chunk: size=3494 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-0.htm.xhtml" id="pg-header" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=8059 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-1.htm.xhtml" id="item4" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=22627 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-2.htm.xhtml" id="item5" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=1598 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-3.htm.xhtml" id="item6" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=27022 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-4.htm.xhtml" id="fn1" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=17847 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-5.htm.xhtml" id="item7" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=18910 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-6.htm.xhtml" id="item8" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=28608 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-7.htm.xhtml" id="item9" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=14653 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-8.htm.xhtml" id="item10" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=38945 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-9.htm.xhtml" id="item11" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=19817 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-10.htm.xhtml" id="item12" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=15404 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-11.htm.xhtml" id="item13" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=21321 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-12.htm.xhtml" id="item14" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=21443 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-13.htm.xhtml" id="item15" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=14090 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-14.htm.xhtml" id="item16" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=14611 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-15.htm.xhtml" id="item17" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=22124 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-16.htm.xhtml" id="item18" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=17165 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-17.htm.xhtml" id="item19" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=13352 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-18.htm.xhtml" id="item20" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=27364 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-19.htm.xhtml" id="item21" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=9633 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-20.htm.xhtml" id="item22" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=27996 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-21.htm.xhtml" id="item23" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=8125 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-22.htm.xhtml" id="item24" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=14568 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-23.htm.xhtml" id="item25" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=18223 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-24.htm.xhtml" id="item26" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=8975 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-25.htm.xhtml" id="item27" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=20545 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-26.htm.xhtml" id="item28" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=3880 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-27.htm.xhtml" id="item29" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=24978 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-28.htm.xhtml" id="item30" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=26591 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-29.htm.xhtml" id="item31" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=9886 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-30.htm.xhtml" id="item32" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=10917 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-31.htm.xhtml" id="item33" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=21808 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-32.htm.xhtml" id="item34" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=28453 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-33.htm.xhtml" id="item35" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=26370 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-34.htm.xhtml" id="item36" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=9103 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-35.htm.xhtml" id="item37" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=32533 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-36.htm.xhtml" id="item38" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=9188 Split on div.chapter-->
+    <item href="4181023443023872616_74-h-37.htm.xhtml" id="item39" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=16398 Split on footer-->
+    <item href="4181023443023872616_74-h-38.htm.xhtml" id="item40" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=19630-->
+    <item href="4181023443023872616_74-h-39.htm.xhtml" id="pg-footer" media-type="application/xhtml+xml"/>
+    <item href="toc.xhtml" id="ncx" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncx2" media-type="application/x-dtbncx+xml"/>
+    <item href="wrap0000.xhtml" id="coverpage-wrapper" media-type="application/xhtml+xml" properties="svg"/>
+  </manifest>
+  <spine toc="ncx2">
+    <itemref idref="coverpage-wrapper"/>
+    <itemref idref="pg-header"/>
+    <itemref idref="item4"/>
+    <itemref idref="item5"/>
+    <itemref idref="item6"/>
+    <itemref idref="fn1"/>
+    <itemref idref="item7"/>
+    <itemref idref="item8"/>
+    <itemref idref="item9"/>
+    <itemref idref="item10"/>
+    <itemref idref="item11"/>
+    <itemref idref="item12"/>
+    <itemref idref="item13"/>
+    <itemref idref="item14"/>
+    <itemref idref="item15"/>
+    <itemref idref="item16"/>
+    <itemref idref="item17"/>
+    <itemref idref="item18"/>
+    <itemref idref="item19"/>
+    <itemref idref="item20"/>
+    <itemref idref="item21"/>
+    <itemref idref="item22"/>
+    <itemref idref="item23"/>
+    <itemref idref="item24"/>
+    <itemref idref="item25"/>
+    <itemref idref="item26"/>
+    <itemref idref="item27"/>
+    <itemref idref="item28"/>
+    <itemref idref="item29"/>
+    <itemref idref="item30"/>
+    <itemref idref="item31"/>
+    <itemref idref="item32"/>
+    <itemref idref="item33"/>
+    <itemref idref="item34"/>
+    <itemref idref="item35"/>
+    <itemref idref="item36"/>
+    <itemref idref="item37"/>
+    <itemref idref="item38"/>
+    <itemref idref="item39"/>
+    <itemref idref="item40"/>
+    <itemref idref="pg-footer"/>
+  </spine>
+</package>
